@@ -1,24 +1,81 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://example.com/</loc>
+    <loc>https://fitin3.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fitin3.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://fitin3.com/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://fitin3.com/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fitin3.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://fitin3.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fitin3.com/" />
   </url>
   <url>
-    <loc>https://example.com/es/</loc>
+    <loc>https://fitin3.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fitin3.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://fitin3.com/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://fitin3.com/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fitin3.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://fitin3.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fitin3.com/" />
   </url>
   <url>
-    <loc>https://example.com/fr/</loc>
+    <loc>https://fitin3.com/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fitin3.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://fitin3.com/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://fitin3.com/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fitin3.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://fitin3.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fitin3.com/" />
   </url>
   <url>
-    <loc>https://example.com/it/</loc>
+    <loc>https://fitin3.com/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fitin3.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://fitin3.com/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://fitin3.com/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fitin3.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://fitin3.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fitin3.com/" />
   </url>
   <url>
-    <loc>https://example.com/de/</loc>
+    <loc>https://fitin3.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fitin3.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://fitin3.com/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://fitin3.com/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fitin3.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://fitin3.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fitin3.com/" />
   </url>
   <url>
-    <loc>https://example.com/pt/</loc>
+    <loc>https://fitin3.com/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fitin3.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://fitin3.com/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://fitin3.com/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fitin3.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://fitin3.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fitin3.com/" />
   </url>
   <url>
-    <loc>https://example.com/zh/</loc>
+    <loc>https://fitin3.com/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://fitin3.com/fr/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://fitin3.com/it/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://fitin3.com/de/" />
+    <xhtml:link rel="alternate" hreflang="pt" href="https://fitin3.com/pt/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://fitin3.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fitin3.com/" />
   </url>
 </urlset>

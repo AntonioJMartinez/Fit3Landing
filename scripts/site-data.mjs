@@ -20,6 +20,7 @@ export const siteConfig = {
     iosAppStoreBadgeLabel: 'Download on the App Store',
   },
   seo: {
+    googleSiteVerification: 'YYHqFWPJWAujEIqzM07zQ_gR9GMZgblZ2sVeVZkh5Nw',
     ogImagePath: '/images/hero-bg.png',
     keywords: {
       en: 'fitness app, workout planner, nutrition tracker, personal trainer app, Apple Watch fitness, AI fitness coach',
@@ -60,7 +61,7 @@ export const locales = {
     label: 'English',
     nativeLabel: 'English',
     dir: 'ltr',
-    title: 'Fit3 — Your AI Personal Fitness Coach',
+    title: 'AI Workout Planner & Meal Tracker App | Fit3',
     description:
       'Fit3 is your all-in-one personal fitness coach with AI workout plans, nutrition tracking, progress analytics, and Apple Watch integration.',
     nav: {
@@ -72,8 +73,8 @@ export const locales = {
     },
     hero: {
       badge: 'Reach your goal in 3 months',
-      titleTop: 'Your Personal',
-      titleAccent: 'Fitness Coach',
+      titleTop: 'AI Workout Planner',
+      titleAccent: '& Meal Tracker',
       subtitle:
         'Personalized workout programs, intelligent nutrition tracking, and real-time progress analytics tailored to your body, goals, and equipment.',
       cta: 'Download on App Store',
@@ -180,9 +181,9 @@ export const locales = {
     label: 'Spanish',
     nativeLabel: 'Español',
     dir: 'ltr',
-    title: 'Fit3 — Tu entrenador personal de fitness con IA',
+    title: 'Planificador de entrenamientos y nutrición con IA | Fit3',
     description:
-      'Fit3 es tu entrenador personal de fitness todo en uno con planes de entrenamiento con IA, seguimiento nutricional, analitica de progreso e integracion con Apple Watch.',
+      'Fit3 reúne planes de entrenamiento con IA, seguimiento nutricional, análisis de progreso y Apple Watch para ayudarte a alcanzar tus objetivos.',
     nav: {
       features: 'Funciones',
       howItWorks: 'Como funciona',
@@ -192,8 +193,8 @@ export const locales = {
     },
     hero: {
       badge: 'Alcanza tu objetivo en 3 meses',
-      titleTop: 'Tu entrenador',
-      titleAccent: 'de fitness',
+      titleTop: 'Planifica entrenamientos',
+      titleAccent: 'y controla tu nutrición',
       subtitle:
         'Programas de entrenamiento personalizados, seguimiento nutricional inteligente y analitica en tiempo real adaptados a tu cuerpo, metas y equipo.',
       cta: 'Descargar en App Store',
@@ -300,7 +301,7 @@ export const locales = {
     label: 'French',
     nativeLabel: 'Français',
     dir: 'ltr',
-    title: 'Fit3 — Votre coach fitness personnel avec IA',
+    title: 'Programme de sport et suivi nutrition avec IA | Fit3',
     description:
       'Fit3 est votre coach fitness tout-en-un avec programmes IA, suivi nutritionnel, analyses de progression et integration Apple Watch.',
     nav: {
@@ -312,8 +313,8 @@ export const locales = {
     },
     hero: {
       badge: 'Atteignez votre objectif en 3 mois',
-      titleTop: 'Votre coach',
-      titleAccent: 'fitness personnel',
+      titleTop: 'Programme de sport',
+      titleAccent: 'et suivi nutrition',
       subtitle:
         'Des programmes personnalises, un suivi nutritionnel intelligent et des analyses en temps reel adaptes a votre corps, vos objectifs et votre materiel.',
       cta: "Telecharger sur l'App Store",
@@ -420,7 +421,7 @@ export const locales = {
     label: 'Italian',
     nativeLabel: 'Italiano',
     dir: 'ltr',
-    title: 'Fit3 — Il tuo personal fitness coach con IA',
+    title: 'Piano di allenamento e dieta con IA | Fit3',
     description:
       'Fit3 e il tuo fitness coach all-in-one con programmi IA, tracking nutrizionale, analisi dei progressi e integrazione Apple Watch.',
     nav: {
@@ -432,8 +433,8 @@ export const locales = {
     },
     hero: {
       badge: 'Raggiungi il tuo obiettivo in 3 mesi',
-      titleTop: 'Il tuo coach',
-      titleAccent: 'fitness personale',
+      titleTop: 'Piano di allenamento',
+      titleAccent: 'e nutrizione',
       subtitle:
         'Programmi di allenamento personalizzati, tracking nutrizionale intelligente e analisi in tempo reale adattati al tuo corpo, ai tuoi obiettivi e alla tua attrezzatura.',
       cta: 'Scarica su App Store',
@@ -540,7 +541,7 @@ export const locales = {
     label: 'German',
     nativeLabel: 'Deutsch',
     dir: 'ltr',
-    title: 'Fit3 — Dein persoenlicher Fitness Coach mit KI',
+    title: 'KI-Trainingsplaner & Ernährungstracker | Fit3',
     description:
       'Fit3 ist dein All-in-one Fitness Coach mit KI-Trainingsplaenen, Ernaehrungstracking, Fortschrittsanalysen und Apple Watch Integration.',
     nav: {
@@ -552,8 +553,8 @@ export const locales = {
     },
     hero: {
       badge: 'Erreiche dein Ziel in 3 Monaten',
-      titleTop: 'Dein persoenlicher',
-      titleAccent: 'Fitness Coach',
+      titleTop: 'KI-Trainingsplaner',
+      titleAccent: '& Ernährungstracker',
       subtitle:
         'Personalisierte Trainingsplaene, intelligentes Ernaehrungstracking und Echtzeit-Analysen passend zu deinem Koerper, deinen Zielen und deinem Equipment.',
       cta: 'Im App Store laden',
@@ -660,7 +661,7 @@ export const locales = {
     label: 'Portuguese',
     nativeLabel: 'Português',
     dir: 'ltr',
-    title: 'Fit3 — O teu personal trainer com IA',
+    title: 'Plano de treino e nutrição com IA | Fit3',
     description:
       'A Fit3 é o teu coach de fitness tudo-em-um com planos de treino por IA, acompanhamento nutricional, analise de progresso e integracao com Apple Watch.',
     nav: {
@@ -672,8 +673,8 @@ export const locales = {
     },
     hero: {
       badge: 'Atinge o teu objetivo em 3 meses',
-      titleTop: 'O teu coach',
-      titleAccent: 'de fitness',
+      titleTop: 'Plano de treino',
+      titleAccent: 'e nutrição com IA',
       subtitle:
         'Planos de treino personalizados, acompanhamento nutricional inteligente e analise em tempo real adaptados ao teu corpo, objetivos e equipamento.',
       cta: 'Descarregar na App Store',
@@ -780,7 +781,7 @@ export const locales = {
     label: 'Chinese',
     nativeLabel: '中文',
     dir: 'ltr',
-    title: 'Fit3 — 你的 AI 私人健身教练',
+    title: 'AI 健身计划与饮食追踪 App | Fit3',
     description:
       'Fit3 是一款一体化健身应用，提供 AI 训练计划、营养追踪、进度分析，以及 Apple Watch 集成。',
     nav: {
@@ -792,8 +793,8 @@ export const locales = {
     },
     hero: {
       badge: '3 个月内更接近目标',
-      titleTop: '你的专属',
-      titleAccent: '健身教练',
+      titleTop: 'AI 健身计划',
+      titleAccent: '与饮食追踪',
       subtitle:
         '个性化训练计划、智能营养追踪和实时进度分析，根据你的身体情况、目标和器械条件进行调整。',
       cta: '在 App Store 下载',

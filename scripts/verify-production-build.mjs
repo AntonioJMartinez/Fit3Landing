@@ -16,6 +16,7 @@ const pages = [
   'pt/index.html',
   'zh/index.html',
 ];
+const googleSiteVerification = 'YYHqFWPJWAujEIqzM07zQ_gR9GMZgblZ2sVeVZkh5Nw';
 const issues = [];
 
 function resolveLocalReference(reference) {
@@ -46,6 +47,14 @@ for (const page of pages) {
     html.includes('href="#"')
   ) {
     issues.push(`${page}: contains a placeholder or inert link`);
+  }
+
+  if (
+    !html.includes(
+      `<meta name="google-site-verification" content="${googleSiteVerification}" />`
+    )
+  ) {
+    issues.push(`${page}: missing Google Search Console verification meta tag`);
   }
 
   const configuredValues = [
@@ -100,6 +109,14 @@ for (const publicFile of ['robots.txt', 'sitemap.xml']) {
 
   if (!contents.includes(productionConfig.siteUrl) || contents.includes('example.com')) {
     issues.push(`${publicFile}: does not use the configured production origin`);
+  }
+}
+
+const sitemap = fs.readFileSync(path.join(distDir, 'sitemap.xml'), 'utf8');
+
+for (const hreflang of ['en', 'es', 'fr', 'it', 'de', 'pt', 'zh', 'x-default']) {
+  if (!sitemap.includes(`hreflang="${hreflang}"`)) {
+    issues.push(`sitemap.xml: missing ${hreflang} hreflang alternates`);
   }
 }
 

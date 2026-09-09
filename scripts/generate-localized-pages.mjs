@@ -200,6 +200,7 @@ function renderPage(code) {
   <title>${escapeHtml(locale.title)}</title>
   <meta name="description" content="${escapeHtml(locale.description)}" />
   <meta name="keywords" content="${escapeHtml(siteConfig.seo.keywords[code])}" />
+  <meta name="google-site-verification" content="${escapeHtml(siteConfig.seo.googleSiteVerification)}" />
   <meta name="robots" content="index,follow,max-image-preview:large" />
   <meta name="theme-color" content="#0C0E0D" />
   <meta property="og:title" content="${escapeHtml(locale.title)}" />
@@ -366,12 +367,20 @@ function renderSitemap() {
   const urls = languageOrder
     .map((code) => {
       const locale = locales[code];
-      return `  <url>\n    <loc>${absoluteUrl(locale.path)}</loc>\n  </url>`;
+      const alternates = languageOrder
+        .map((alternateCode) => {
+          const alternate = locales[alternateCode];
+          return `    <xhtml:link rel="alternate" hreflang="${alternate.lang}" href="${absoluteUrl(alternate.path)}" />`;
+        })
+        .join('\n');
+
+      return `  <url>\n    <loc>${absoluteUrl(locale.path)}</loc>\n${alternates}\n    <xhtml:link rel="alternate" hreflang="x-default" href="${absoluteUrl(locales[siteConfig.defaultLocale].path)}" />\n  </url>`;
     })
     .join('\n');
 
   return `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
 ${urls}
 </urlset>
 `;
