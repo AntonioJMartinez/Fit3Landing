@@ -1,0 +1,28 @@
+# Fit3
+
+> Fit3 is a free iPhone fitness app (App Store name: "Workout Planner & Meal Tracker") that builds personalized workout plans from your goal, experience level, available equipment and training frequency, and tracks meals, calories and macros. It works with Apple Watch and Apple Health.
+
+Official website: https://fitin3.com/
+App Store: https://apps.apple.com/app/id6756927629
+Support and FAQ: https://recondite-muenster-de4.notion.site/Frequent-Questions-Fit3-31f34bbaf0bc80db868ff2c9d6560ce2
+Privacy policy: https://recondite-muenster-de4.notion.site/Privacy-Policy-Fit3-31f34bbaf0bc804ea6cde3bc1eed15f2
+
+## What Fit3 does
+
+- Personalized workout plans for five goals: lose fat, build muscle, improve endurance, get "super fit", or maintain fitness.
+- Plans adapt to experience level (beginner to expert), equipment (bodyweight, dumbbells, barbell and more) and 1 to 7 training days per week.
+- Workout tracking with sets, reps, weight, tempo and rest timers, plus exercise demonstrations.
+- Nutrition tracking with daily calorie and macro targets calculated with the Mifflin-St Jeor and Katch-McArdle equations.
+- Progress tracking for body metrics, strength and streaks; Apple Watch workouts and Apple Health sync.
+
+## Pages
+
+- [Fit3 home (English)](https://fitin3.com/)
+- [Fit3 en español](https://fitin3.com/es/)
+- [Fit3 en français](https://fitin3.com/fr/)
+- [Fit3 in italiano](https://fitin3.com/it/)
+- [Fit3 auf Deutsch](https://fitin3.com/de/)
+- [Fit3 em português](https://fitin3.com/pt/)
+- [Fit3 中文](https://fitin3.com/zh/)
+
+Fit3 provides general fitness and nutrition guidance and is not a substitute for medical advice.

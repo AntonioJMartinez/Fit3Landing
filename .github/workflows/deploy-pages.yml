@@ -16,7 +16,10 @@ concurrency:
 
 env:
   FIT3_SITE_URL: https://fitin3.com
-  FIT3_HIDE_LEGAL_LINKS: 'true'
+  FIT3_HIDE_LEGAL_LINKS: 'false'
+  FIT3_PRIVACY_URL: https://recondite-muenster-de4.notion.site/Privacy-Policy-Fit3-31f34bbaf0bc804ea6cde3bc1eed15f2
+  FIT3_TERMS_URL: https://recondite-muenster-de4.notion.site/Terms-of-Use-Fit3-31f34bbaf0bc8039bcaad1374556de22
+  FIT3_SUPPORT_URL: https://recondite-muenster-de4.notion.site/Frequent-Questions-Fit3-31f34bbaf0bc80db868ff2c9d6560ce2
   FIT3_APP_STORE_ID: '6756927629'
   FIT3_APP_STORE_URL: https://apps.apple.com/us/app/workout-planner-meal-tracker/id6756927629
 
@@ -57,3 +60,17 @@ jobs:
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+      - name: Notify IndexNow (Bing, Yandex, Seznam, Naver)
+        continue-on-error: true
+        env:
+          SITE: https://fitin3.com
+          INDEXNOW_KEY: 1b27b5ba7bc5721de8525edd1451a56f
+        run: |
+          sleep 60
+          curl -fsSL "$SITE/sitemap.xml" | grep -o '<loc>[^<]*' | sed 's/<loc>//' > urls.txt
+          jq -n --arg host "${SITE#https://}" --arg key "$INDEXNOW_KEY" --arg loc "$SITE/$INDEXNOW_KEY.txt" \
+            --rawfile urls urls.txt \
+            '{host: $host, key: $key, keyLocation: $loc, urlList: ($urls | split("\n") | map(select(length > 0)))}' > payload.json
+          curl -sS -o /dev/null -w "IndexNow HTTP %{http_code} for $(wc -l < urls.txt) URLs\n" \
+            -X POST https://api.indexnow.org/indexnow \
+            -H 'Content-Type: application/json; charset=utf-8' --data @payload.json

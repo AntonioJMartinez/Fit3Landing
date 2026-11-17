@@ -9,9 +9,8 @@ export const siteConfig = {
     linksEnabled: productionConfig.legal.linksEnabled,
     privacyUrl: productionConfig.legal.privacyUrl,
     termsUrl: productionConfig.legal.termsUrl,
-    contactUrl: productionConfig.supportEmail
-      ? `mailto:${productionConfig.supportEmail}`
-      : '',
+    contactUrl: productionConfig.supportUrl
+      || (productionConfig.supportEmail ? `mailto:${productionConfig.supportEmail}` : ''),
   },
   app: {
     appStoreId: productionConfig.app.appStoreId,
@@ -40,9 +39,9 @@ export const siteConfig = {
 };
 
 const sharedStats = [
-  { target: 1300, suffix: '+', label: { en: 'Exercises', es: 'Ejercicios', fr: 'Exercices', it: 'Esercizi', de: 'Ubungen', pt: 'Exercicios', zh: '动作' } },
+  { target: 1300, suffix: '+', label: { en: 'Exercises', es: 'Ejercicios', fr: 'Exercices', it: 'Esercizi', de: 'Übungen', pt: 'Exercícios', zh: '动作' } },
   { target: 50, suffix: '+', label: { en: 'Workout Templates', es: 'Plantillas', fr: 'Programmes', it: 'Schede', de: 'Vorlagen', pt: 'Modelos', zh: '训练模板' } },
-  { target: 5, suffix: '', label: { en: 'Star Rating', es: 'Puntuacion', fr: 'Note', it: 'Valutazione', de: 'Sterne', pt: 'Avaliacao', zh: '星级评分' } },
+  { target: 5, suffix: '', label: { en: 'Fitness Goals', es: 'Objetivos de fitness', fr: 'Objectifs fitness', it: 'Obiettivi fitness', de: 'Fitnessziele', pt: 'Objetivos de fitness', zh: '健身目标' } },
 ];
 
 const sharedScreenshots = {
@@ -94,7 +93,7 @@ export const locales = {
       benefitsSubtitle: 'Every feature is designed to remove guesswork from your fitness journey.',
       ctaTitle: 'Ready to Transform Your Body?',
       ctaSubtitle:
-        "Join thousands who have already started their fitness journey with Fit3. Download for free and get your AI-powered plan today.",
+        "Tell Fit3 your goal, experience, and equipment, and get a personalized workout and nutrition plan. Free to download.",
       ctaNote: 'Free to download • No credit card required',
     },
     features: [
@@ -186,7 +185,7 @@ export const locales = {
       'Fit3 reúne planes de entrenamiento con IA, seguimiento nutricional, análisis de progreso y Apple Watch para ayudarte a alcanzar tus objetivos.',
     nav: {
       features: 'Funciones',
-      howItWorks: 'Como funciona',
+      howItWorks: 'Cómo funciona',
       benefits: 'Ventajas',
       download: 'Descargar gratis',
       languageLabel: 'Idioma',
@@ -196,26 +195,26 @@ export const locales = {
       titleTop: 'Planifica entrenamientos',
       titleAccent: 'y controla tu nutrición',
       subtitle:
-        'Programas de entrenamiento personalizados, seguimiento nutricional inteligente y analitica en tiempo real adaptados a tu cuerpo, metas y equipo.',
+        'Programas de entrenamiento personalizados, seguimiento nutricional inteligente y analítica en tiempo real adaptados a tu cuerpo, metas y equipo.',
       cta: 'Descargar en App Store',
     },
     sections: {
       featuresTag: 'Funciones',
       featuresTitle: 'Todo lo que necesitas para',
       featuresAccent: 'transformarte',
-      featuresSubtitle: 'Cuatro modulos potentes trabajando juntos para ayudarte a progresar.',
-      howTag: 'Como funciona',
+      featuresSubtitle: 'Cuatro módulos potentes trabajando juntos para ayudarte a progresar.',
+      howTag: 'Cómo funciona',
       howTitle: 'Empieza en',
       howAccent: '3 pasos simples',
-      howSubtitle: 'Desde la descarga hasta tu primera sesion en minutos.',
-      benefitsTag: 'Por que Fit3',
-      benefitsTitle: 'Disenado para',
+      howSubtitle: 'Desde la descarga hasta tu primera sesión en minutos.',
+      benefitsTag: 'Por qué Fit3',
+      benefitsTitle: 'Diseñado para',
       benefitsAccent: 'resultados reales',
-      benefitsSubtitle: 'Cada funcion esta pensada para eliminar las dudas de tu camino fitness.',
-      ctaTitle: 'Listo para transformar tu cuerpo?',
+      benefitsSubtitle: 'Cada función está pensada para eliminar las dudas de tu camino fitness.',
+      ctaTitle: '¿Listo para transformar tu cuerpo?',
       ctaSubtitle:
-        'Unete a miles de personas que ya empezaron su camino fitness con Fit3. Descargala gratis y consigue tu plan con IA hoy.',
-      ctaNote: 'Descarga gratis • Sin tarjeta de credito',
+        'Cuéntale a Fit3 tu objetivo, tu experiencia y tu material, y recibe un plan de entrenamiento y nutrición personalizado. Descárgala gratis.',
+      ctaNote: 'Descarga gratis • Sin tarjeta de crédito',
     },
     features: [
       {
@@ -238,17 +237,17 @@ export const locales = {
         icon: '🥗',
         title: 'Seguimiento nutricional',
         description:
-          'Planificacion diaria de comidas con calorias y macros por ingrediente, alineada con tus metas.',
+          'Planificación diaria de comidas con calorías y macros por ingrediente, alineada con tus metas.',
         image: sharedScreenshots.nutrition,
-        alt: 'Plan de comidas y seguimiento de calorias en Fit3',
+        alt: 'Plan de comidas y seguimiento de calorías en Fit3',
       },
       {
         icon: '🎯',
         title: 'Seguimiento de objetivos',
         description:
-          'Controla composicion corporal, fuerza y progreso semanal con datos faciles de entender.',
+          'Controla composición corporal, fuerza y progreso semanal con datos fáciles de entender.',
         image: sharedScreenshots.goals,
-        alt: 'Pantalla de progreso y transformacion corporal en Fit3',
+        alt: 'Pantalla de progreso y transformación corporal en Fit3',
       },
     ],
     steps: [
@@ -275,15 +274,15 @@ export const locales = {
       },
     ],
     benefits: [
-      ['🤖', 'Personalizacion con IA', 'Los planes se adaptan a tu cuerpo, metas, equipo y experiencia.'],
-      ['🎬', 'Demostraciones', 'Guias animadas y explicaciones paso a paso para cada ejercicio.'],
-      ['🍎', 'Nutricion inteligente', 'Comidas con calorias y macros segun tus preferencias alimentarias.'],
-      ['⌚', 'Apple Watch', 'Entrena desde tu muñeca con pulso, calorias y datos en tiempo real.'],
-      ['📊', 'Analitica de progreso', 'Graficos de fuerza, medidas, rachas y constancia.'],
-      ['❤️', 'Sincronizacion con HealthKit', 'Tus datos de salud y fitness unidos entre iPhone y Apple Watch.'],
+      ['🤖', 'Personalización con IA', 'Los planes se adaptan a tu cuerpo, metas, equipo y experiencia.'],
+      ['🎬', 'Demostraciones', 'Guías animadas y explicaciones paso a paso para cada ejercicio.'],
+      ['🍎', 'Nutrición inteligente', 'Comidas con calorías y macros según tus preferencias alimentarias.'],
+      ['⌚', 'Apple Watch', 'Entrena desde tu muñeca con pulso, calorías y datos en tiempo real.'],
+      ['📊', 'Analítica de progreso', 'Gráficos de fuerza, medidas, rachas y constancia.'],
+      ['❤️', 'Sincronización con HealthKit', 'Tus datos de salud y fitness unidos entre iPhone y Apple Watch.'],
     ],
     footer: {
-      privacy: 'Politica de privacidad',
+      privacy: 'Política de privacidad',
       terms: 'Condiciones de uso',
       contact: 'Contacto',
       copyright: '© 2026 Fit3. Todos los derechos reservados.',
@@ -303,12 +302,12 @@ export const locales = {
     dir: 'ltr',
     title: 'Programme de sport et suivi nutrition avec IA | Fit3',
     description:
-      'Fit3 est votre coach fitness tout-en-un avec programmes IA, suivi nutritionnel, analyses de progression et integration Apple Watch.',
+      'Fit3 est votre coach fitness tout-en-un avec programmes IA, suivi nutritionnel, analyses de progression et intégration Apple Watch.',
     nav: {
-      features: 'Fonctionnalites',
-      howItWorks: 'Comment ca marche',
+      features: 'Fonctionnalités',
+      howItWorks: 'Comment ça marche',
       benefits: 'Avantages',
-      download: 'Telecharger',
+      download: 'Télécharger',
       languageLabel: 'Langue',
     },
     hero: {
@@ -316,49 +315,49 @@ export const locales = {
       titleTop: 'Programme de sport',
       titleAccent: 'et suivi nutrition',
       subtitle:
-        'Des programmes personnalises, un suivi nutritionnel intelligent et des analyses en temps reel adaptes a votre corps, vos objectifs et votre materiel.',
-      cta: "Telecharger sur l'App Store",
+        'Des programmes personnalisés, un suivi nutritionnel intelligent et des analyses en temps réel adaptés à votre corps, vos objectifs et votre matériel.',
+      cta: "Télécharger sur l'App Store",
     },
     sections: {
-      featuresTag: 'Fonctionnalites',
-      featuresTitle: 'Tout ce qu il vous faut pour',
+      featuresTag: 'Fonctionnalités',
+      featuresTitle: 'Tout ce qu’il vous faut pour',
       featuresAccent: 'progresser',
       featuresSubtitle: 'Quatre modules puissants pour construire votre meilleure routine.',
-      howTag: 'Comment ca marche',
+      howTag: 'Comment ça marche',
       howTitle: 'Commencez en',
-      howAccent: '3 etapes simples',
-      howSubtitle: 'Du telechargement a votre premiere seance en quelques minutes.',
+      howAccent: '3 étapes simples',
+      howSubtitle: 'Du téléchargement à votre première séance en quelques minutes.',
       benefitsTag: 'Pourquoi Fit3',
-      benefitsTitle: 'Concu pour',
-      benefitsAccent: 'des resultats concrets',
-      benefitsSubtitle: 'Chaque fonctionnalite est pensee pour enlever le doute de votre progression.',
-      ctaTitle: 'Pret a transformer votre corps ?',
+      benefitsTitle: 'Conçu pour',
+      benefitsAccent: 'des résultats concrets',
+      benefitsSubtitle: 'Chaque fonctionnalité est pensée pour enlever le doute de votre progression.',
+      ctaTitle: 'Prêt à transformer votre corps ?',
       ctaSubtitle:
-        'Rejoignez des milliers de personnes qui ont deja commence leur parcours fitness avec Fit3. Telechargez gratuitement et recevez votre plan IA.',
-      ctaNote: 'Telechargement gratuit • Sans carte bancaire',
+        'Indiquez à Fit3 votre objectif, votre niveau et votre matériel, et recevez un programme d’entraînement et de nutrition personnalisé. Téléchargement gratuit.',
+      ctaNote: 'Téléchargement gratuit • Sans carte bancaire',
     },
     features: [
       {
         icon: '🏋️',
-        title: 'Suivi des seances',
+        title: 'Suivi des séances',
         description:
-          'Suivi en temps reel avec demos, journal des series et repetitions, tempo et temps de repos.',
+          'Suivi en temps réel avec démos, journal des séries et répétitions, tempo et temps de repos.',
         image: sharedScreenshots.workout,
-        alt: 'Suivi des exercices Fit3 avec charges, series et repetitions',
+        alt: 'Suivi des exercices Fit3 avec charges, séries et répétitions',
       },
       {
         icon: '📋',
-        title: 'Planification entrainement',
+        title: 'Planification de l’entraînement',
         description:
-          'Programmes sur plusieurs semaines adaptes a vos objectifs, votre niveau et votre equipement.',
+          'Programmes sur plusieurs semaines adaptés à vos objectifs, votre niveau et votre équipement.',
         image: sharedScreenshots.planner,
-        alt: 'Programme hebdomadaire personnalise dans Fit3',
+        alt: 'Programme hebdomadaire personnalisé dans Fit3',
       },
       {
         icon: '🥗',
         title: 'Suivi nutritionnel',
         description:
-          'Planification quotidienne des repas avec calories et macros par ingredient.',
+          'Planification quotidienne des repas avec calories et macros par ingrédient.',
         image: sharedScreenshots.nutrition,
         alt: 'Suivi nutritionnel Fit3 avec repas et calories',
       },
@@ -366,47 +365,47 @@ export const locales = {
         icon: '🎯',
         title: 'Suivi des objectifs',
         description:
-          'Suivez la composition corporelle, la force et les progres a long terme avec des insights clairs.',
+          'Suivez la composition corporelle, la force et les progrès à long terme avec des insights clairs.',
         image: sharedScreenshots.goals,
-        alt: 'Ecran de progression physique et objectifs dans Fit3',
+        alt: 'Écran de progression physique et objectifs dans Fit3',
       },
     ],
     steps: [
       {
         number: '01',
         icon: '🎯',
-        title: 'Definissez vos objectifs',
+        title: 'Définissez vos objectifs',
         description:
-          'Indiquez vos objectifs, votre profil, votre niveau et votre materiel pour partir de votre situation reelle.',
+          'Indiquez vos objectifs, votre profil, votre niveau et votre matériel pour partir de votre situation réelle.',
       },
       {
         number: '02',
         icon: '⚡',
         title: 'Recevez votre plan',
         description:
-          'Obtenez un programme d entrainement et de nutrition personnalise pour votre corps et votre mode de vie.',
+          'Obtenez un programme d’entraînement et de nutrition personnalisé pour votre corps et votre mode de vie.',
       },
       {
         number: '03',
         icon: '📈',
         title: 'Suivez et transformez',
         description:
-          'Enregistrez vos seances et vos repas puis visualisez votre progression avec analyses et tendances.',
+          'Enregistrez vos séances et vos repas puis visualisez votre progression avec analyses et tendances.',
       },
     ],
     benefits: [
-      ['🤖', 'Personnalisation IA', 'Les plans s adaptent a votre corps, vos objectifs, votre materiel et votre niveau.'],
-      ['🎬', 'Demos exercice', 'Animations et explications pas a pas pour chaque mouvement.'],
-      ['🍎', 'Nutrition intelligente', 'Repas, calories et macros selon vos preferences alimentaires.'],
-      ['⌚', 'Apple Watch', 'Suivez vos entrainements au poignet avec frequence cardiaque et calories.'],
-      ['📊', 'Analyses de progression', 'Graphiques pour la force, les mesures, les series et la regularite.'],
-      ['❤️', 'Synchronisation HealthKit', 'Vos donnees fitness reunies entre iPhone, Apple Watch et Apple Health.'],
+      ['🤖', 'Personnalisation IA', 'Les plans s’adaptent à votre corps, vos objectifs, votre matériel et votre niveau.'],
+      ['🎬', 'Démos d’exercices', 'Animations et explications pas à pas pour chaque mouvement.'],
+      ['🍎', 'Nutrition intelligente', 'Repas, calories et macros selon vos préférences alimentaires.'],
+      ['⌚', 'Apple Watch', 'Suivez vos entraînements au poignet avec fréquence cardiaque et calories.'],
+      ['📊', 'Analyses de progression', 'Graphiques pour la force, les mesures, les séries et la régularité.'],
+      ['❤️', 'Synchronisation HealthKit', 'Vos données fitness réunies entre iPhone, Apple Watch et Apple Health.'],
     ],
     footer: {
-      privacy: 'Confidentialite',
-      terms: 'Conditions d utilisation',
+      privacy: 'Confidentialité',
+      terms: 'Conditions d’utilisation',
       contact: 'Contact',
-      copyright: '© 2026 Fit3. Tous droits reserves.',
+      copyright: '© 2026 Fit3. Tous droits réservés.',
     },
     schema: {
       appCategory: 'HealthApplication',
@@ -423,7 +422,7 @@ export const locales = {
     dir: 'ltr',
     title: 'Piano di allenamento e dieta con IA | Fit3',
     description:
-      'Fit3 e il tuo fitness coach all-in-one con programmi IA, tracking nutrizionale, analisi dei progressi e integrazione Apple Watch.',
+      'Fit3 è il tuo fitness coach all-in-one con programmi IA, tracking nutrizionale, analisi dei progressi e integrazione Apple Watch.',
     nav: {
       features: 'Funzioni',
       howItWorks: 'Come funziona',
@@ -441,20 +440,20 @@ export const locales = {
     },
     sections: {
       featuresTag: 'Funzioni',
-      featuresTitle: 'Tutto cio che ti serve per',
+      featuresTitle: 'Tutto ciò che ti serve per',
       featuresAccent: 'migliorare',
       featuresSubtitle: 'Quattro moduli potenti che lavorano insieme per costruire il tuo percorso.',
       howTag: 'Come funziona',
       howTitle: 'Inizia in',
       howAccent: '3 semplici passi',
       howSubtitle: 'Dal download al primo allenamento in pochi minuti.',
-      benefitsTag: 'Perche Fit3',
+      benefitsTag: 'Perché Fit3',
       benefitsTitle: 'Pensato per',
       benefitsAccent: 'risultati reali',
-      benefitsSubtitle: 'Ogni funzione e progettata per togliere incertezza dal tuo percorso fitness.',
+      benefitsSubtitle: 'Ogni funzione è progettata per togliere incertezza dal tuo percorso fitness.',
       ctaTitle: 'Pronto a trasformare il tuo corpo?',
       ctaSubtitle:
-        'Unisciti a migliaia di persone che hanno gia iniziato il loro percorso con Fit3. Scarica gratis e ottieni il tuo piano con IA.',
+        'Indica a Fit3 obiettivo, esperienza e attrezzatura e ricevi un piano di allenamento e nutrizione personalizzato. Download gratuito.',
       ctaNote: 'Download gratuito • Nessuna carta richiesta',
     },
     features: [
@@ -470,7 +469,7 @@ export const locales = {
         icon: '📋',
         title: 'Pianificatore allenamenti',
         description:
-          'Programmi personalizzati di piu settimane in base a obiettivi, esperienza e attrezzatura.',
+          'Programmi personalizzati di più settimane in base a obiettivi, esperienza e attrezzatura.',
         image: sharedScreenshots.planner,
         alt: 'Programma settimanale personalizzato in Fit3',
       },
@@ -543,7 +542,7 @@ export const locales = {
     dir: 'ltr',
     title: 'KI-Trainingsplaner & Ernährungstracker | Fit3',
     description:
-      'Fit3 ist dein All-in-one Fitness Coach mit KI-Trainingsplaenen, Ernaehrungstracking, Fortschrittsanalysen und Apple Watch Integration.',
+      'Fit3 ist dein All-in-one Fitness Coach mit KI-Trainingsplänen, Ernährungstracking, Fortschrittsanalysen und Apple Watch Integration.',
     nav: {
       features: 'Funktionen',
       howItWorks: 'So funktioniert es',
@@ -556,7 +555,7 @@ export const locales = {
       titleTop: 'KI-Trainingsplaner',
       titleAccent: '& Ernährungstracker',
       subtitle:
-        'Personalisierte Trainingsplaene, intelligentes Ernaehrungstracking und Echtzeit-Analysen passend zu deinem Koerper, deinen Zielen und deinem Equipment.',
+        'Personalisierte Trainingspläne, intelligentes Ernährungstracking und Echtzeit-Analysen passend zu deinem Körper, deinen Zielen und deinem Equipment.',
       cta: 'Im App Store laden',
     },
     sections: {
@@ -569,46 +568,46 @@ export const locales = {
       howAccent: '3 einfachen Schritten',
       howSubtitle: 'Vom Download bis zum ersten Workout in wenigen Minuten.',
       benefitsTag: 'Warum Fit3',
-      benefitsTitle: 'Gemacht fuer',
+      benefitsTitle: 'Gemacht für',
       benefitsAccent: 'echte Resultate',
       benefitsSubtitle: 'Jede Funktion wurde entwickelt, um Unsicherheit aus deiner Fitnessroutine zu nehmen.',
-      ctaTitle: 'Bereit, deinen Koerper zu veraendern?',
+      ctaTitle: 'Bereit, deinen Körper zu verändern?',
       ctaSubtitle:
-        'Schliesse dich Tausenden an, die ihre Fitnessreise mit Fit3 bereits begonnen haben. Kostenlos herunterladen und deinen KI-Plan erhalten.',
-      ctaNote: 'Kostenloser Download • Keine Kreditkarte noetig',
+        'Nenne Fit3 dein Ziel, dein Level und dein Equipment und erhalte einen personalisierten Trainings- und Ernährungsplan. Kostenlos herunterladen.',
+      ctaNote: 'Kostenloser Download • Keine Kreditkarte nötig',
     },
     features: [
       {
         icon: '🏋️',
         title: 'Workout Tracker',
         description:
-          'Training in Echtzeit verfolgen mit Uebungen, Satz- und Wiederholungsprotokoll, Tempo und Pausenzeiten.',
+          'Training in Echtzeit verfolgen mit Übungen, Satz- und Wiederholungsprotokoll, Tempo und Pausenzeiten.',
         image: sharedScreenshots.workout,
-        alt: 'Fit3 Workout Tracker mit Saetzen, Wiederholungen und Gewichten',
+        alt: 'Fit3 Workout Tracker mit Sätzen, Wiederholungen und Gewichten',
       },
       {
         icon: '📋',
         title: 'Trainingsplaner',
         description:
-          'Personalisierte Mehrwochenplaene passend zu deinen Zielen, deinem Level und deinem Equipment.',
+          'Personalisierte Mehrwochenpläne passend zu deinen Zielen, deinem Level und deinem Equipment.',
         image: sharedScreenshots.planner,
         alt: 'Personalisierter Wochenplan im Fit3 Trainingsplaner',
       },
       {
         icon: '🥗',
-        title: 'Ernaehrungstracking',
+        title: 'Ernährungstracking',
         description:
-          'Taegliche Mahlzeitenplanung mit Kalorien und Makros pro Zutat, abgestimmt auf dein Ziel.',
+          'Tägliche Mahlzeitenplanung mit Kalorien und Makros pro Zutat, abgestimmt auf dein Ziel.',
         image: sharedScreenshots.nutrition,
-        alt: 'Fit3 Ernaehrungstracker mit Mahlzeiten und Kalorien',
+        alt: 'Fit3 Ernährungstracker mit Mahlzeiten und Kalorien',
       },
       {
         icon: '🎯',
         title: 'Ziele & Fortschritt',
         description:
-          'Behalte Koerperwerte, Kraftzuwachs und langfristige Entwicklung mit klaren Insights im Blick.',
+          'Behalte Körperwerte, Kraftzuwachs und langfristige Entwicklung mit klaren Insights im Blick.',
         image: sharedScreenshots.goals,
-        alt: 'Fit3 Ansicht fuer Koerperveraenderung und Fortschritt',
+        alt: 'Fit3 Ansicht für Körperveränderung und Fortschritt',
       },
     ],
     steps: [
@@ -617,14 +616,14 @@ export const locales = {
         icon: '🎯',
         title: 'Setze deine Ziele',
         description:
-          'Teile Fit3 deine Ziele, deinen Koerperstatus, dein Level und dein Equipment mit.',
+          'Teile Fit3 deine Ziele, deinen Körperstatus, dein Level und dein Equipment mit.',
       },
       {
         number: '02',
         icon: '⚡',
         title: 'Erhalte deinen Plan',
         description:
-          'Bekomme einen personalisierten Trainings- und Ernaehrungsplan fuer deinen Alltag und deinen Koerper.',
+          'Bekomme einen personalisierten Trainings- und Ernährungsplan für deinen Alltag und deinen Körper.',
       },
       {
         number: '03',
@@ -635,12 +634,12 @@ export const locales = {
       },
     ],
     benefits: [
-      ['🤖', 'KI-Personalisierung', 'Plaene passen sich deinem Koerper, deinen Zielen, deinem Level und deinem Equipment an.'],
-      ['🎬', 'Uebungsdemos', 'Animierte Erklaerungen und Schritt-fuer-Schritt Anleitungen fuer jede Uebung.'],
-      ['🍎', 'Smarte Ernaehrung', 'Mahlzeiten, Kalorien und Makros passend zu deinen Ernaehrungsvorlieben.'],
+      ['🤖', 'KI-Personalisierung', 'Pläne passen sich deinem Körper, deinen Zielen, deinem Level und deinem Equipment an.'],
+      ['🎬', 'Übungsdemos', 'Animierte Erklärungen und Schritt-für-Schritt-Anleitungen für jede Übung.'],
+      ['🍎', 'Smarte Ernährung', 'Mahlzeiten, Kalorien und Makros passend zu deinen Ernährungsvorlieben.'],
       ['⌚', 'Apple Watch', 'Workouts direkt am Handgelenk mit Herzfrequenz, Kalorien und Live-Daten tracken.'],
-      ['📊', 'Fortschrittsanalyse', 'Diagramme fuer Kraft, Koerperwerte, Serien und Trainingskonstanz.'],
-      ['❤️', 'HealthKit Sync', 'Deine Gesundheits- und Fitnessdaten bleiben ueber iPhone und Apple Watch synchron.'],
+      ['📊', 'Fortschrittsanalyse', 'Diagramme für Kraft, Körperwerte, Serien und Trainingskonstanz.'],
+      ['❤️', 'HealthKit Sync', 'Deine Gesundheits- und Fitnessdaten bleiben über iPhone und Apple Watch synchron.'],
     ],
     footer: {
       privacy: 'Datenschutz',
@@ -663,12 +662,12 @@ export const locales = {
     dir: 'ltr',
     title: 'Plano de treino e nutrição com IA | Fit3',
     description:
-      'A Fit3 é o teu coach de fitness tudo-em-um com planos de treino por IA, acompanhamento nutricional, analise de progresso e integracao com Apple Watch.',
+      'A Fit3 é o teu coach de fitness tudo-em-um com planos de treino por IA, acompanhamento nutricional, análise de progresso e integração com Apple Watch.',
     nav: {
       features: 'Funcionalidades',
-      howItWorks: 'Como funciona',
+      howItWorks: 'Cómo funciona',
       benefits: 'Vantagens',
-      download: 'Descarregar gratis',
+      download: 'Descarregar grátis',
       languageLabel: 'Idioma',
     },
     hero: {
@@ -676,41 +675,41 @@ export const locales = {
       titleTop: 'Plano de treino',
       titleAccent: 'e nutrição com IA',
       subtitle:
-        'Planos de treino personalizados, acompanhamento nutricional inteligente e analise em tempo real adaptados ao teu corpo, objetivos e equipamento.',
+        'Planos de treino personalizados, acompanhamento nutricional inteligente e análise em tempo real adaptados ao teu corpo, objetivos e equipamento.',
       cta: 'Descarregar na App Store',
     },
     sections: {
       featuresTag: 'Funcionalidades',
       featuresTitle: 'Tudo o que precisas para',
       featuresAccent: 'evoluir',
-      featuresSubtitle: 'Quatro modulos poderosos a trabalhar em conjunto para melhorar o teu percurso.',
-      howTag: 'Como funciona',
-      howTitle: 'Comeca em',
+      featuresSubtitle: 'Quatro módulos poderosos a trabalhar em conjunto para melhorar o teu percurso.',
+      howTag: 'Cómo funciona',
+      howTitle: 'Começa em',
       howAccent: '3 passos simples',
       howSubtitle: 'Do download ao primeiro treino em poucos minutos.',
       benefitsTag: 'Porque Fit3',
       benefitsTitle: 'Criada para',
       benefitsAccent: 'resultados reais',
-      benefitsSubtitle: 'Cada funcionalidade foi pensada para remover a indecisao do teu percurso fitness.',
+      benefitsSubtitle: 'Cada funcionalidade foi pensada para remover a indecisão do teu percurso fitness.',
       ctaTitle: 'Pronto para transformar o teu corpo?',
       ctaSubtitle:
-        'Junta-te a milhares de pessoas que ja comecaram a sua jornada com a Fit3. Descarrega gratis e recebe hoje o teu plano com IA.',
-      ctaNote: 'Descarregamento gratuito • Sem cartao de credito',
+        'Diz à Fit3 o teu objetivo, experiência e equipamento e recebe um plano de treino e nutrição personalizado. Descarrega grátis.',
+      ctaNote: 'Descarregamento gratuito • Sem cartão de crédito',
     },
     features: [
       {
         icon: '🏋️',
         title: 'Registo de treinos',
         description:
-          'Acompanha cada sessao em tempo real com demonstracoes, series, repeticoes, controlo de ritmo e descansos.',
+          'Acompanha cada sessão em tempo real com demonstrações, séries, repetições, controlo de ritmo e descansos.',
         image: sharedScreenshots.workout,
-        alt: 'Registo de treino da Fit3 com series, repeticoes e carga',
+        alt: 'Registo de treino da Fit3 com séries, repetições e carga',
       },
       {
         icon: '📋',
         title: 'Planeador de treinos',
         description:
-          'Programas personalizados de varias semanas adaptados aos teus objetivos, experiencia e equipamento.',
+          'Programas personalizados de várias semanas adaptados aos teus objetivos, experiência e equipamento.',
         image: sharedScreenshots.planner,
         alt: 'Plano semanal personalizado no planeador de treinos da Fit3',
       },
@@ -718,17 +717,17 @@ export const locales = {
         icon: '🥗',
         title: 'Acompanhamento nutricional',
         description:
-          'Planeamento diario de refeicoes com calorias e macros por ingrediente, alinhado com as tuas metas.',
+          'Planeamento diário de refeições com calorias e macros por ingrediente, alinhado com as tuas metas.',
         image: sharedScreenshots.nutrition,
-        alt: 'Acompanhamento nutricional da Fit3 com refeicoes e calorias',
+        alt: 'Acompanhamento nutricional da Fit3 com refeições e calorias',
       },
       {
         icon: '🎯',
         title: 'Objetivos e progresso',
         description:
-          'Segue composicao corporal, ganhos de forca e evolucao a longo prazo com dados claros.',
+          'Segue composição corporal, ganhos de força e evolução a longo prazo com dados claros.',
         image: sharedScreenshots.goals,
-        alt: 'Ecra de objetivos e progresso corporal na Fit3',
+        alt: 'Ecrã de objetivos e progresso corporal na Fit3',
       },
     ],
     steps: [
@@ -737,34 +736,34 @@ export const locales = {
         icon: '🎯',
         title: 'Define os teus objetivos',
         description:
-          'Partilha com a Fit3 os teus objetivos, perfil corporal, experiencia e equipamento para comecar do teu contexto real.',
+          'Partilha com a Fit3 os teus objetivos, perfil corporal, experiência e equipamento para começar do teu contexto real.',
       },
       {
         number: '02',
         icon: '⚡',
         title: 'Recebe o teu plano',
         description:
-          'Recebe um plano de treino e nutricao personalizado para o teu corpo e estilo de vida.',
+          'Recebe um plano de treino e nutrição personalizado para o teu corpo e estilo de vida.',
       },
       {
         number: '03',
         icon: '📈',
         title: 'Acompanha e transforma',
         description:
-          'Regista treinos e refeicoes e acompanha a tua evolucao com analise, streaks e tendencias.',
+          'Regista treinos e refeições e acompanha a tua evolução com análise, streaks e tendencias.',
       },
     ],
     benefits: [
-      ['🤖', 'Personalizacao com IA', 'Os planos adaptam-se ao teu corpo, objetivos, experiencia e equipamento.'],
-      ['🎬', 'Demonstracoes de exercicios', 'Animacoes e orientacoes passo a passo para cada exercicio.'],
-      ['🍎', 'Nutricao inteligente', 'Refeicoes, calorias e macros ajustados as tuas preferencias alimentares.'],
-      ['⌚', 'Apple Watch', 'Acompanha os treinos no pulso com frequencia cardiaca, calorias e dados em tempo real.'],
-      ['📊', 'Analise de progresso', 'Graficos para forca, metricas corporais, consistencia e rendimento.'],
-      ['❤️', 'Integracao com HealthKit', 'Os teus dados de saude e fitness ficam sincronizados entre iPhone e Apple Watch.'],
+      ['🤖', 'Personalização com IA', 'Os planos adaptam-se ao teu corpo, objetivos, experiência e equipamento.'],
+      ['🎬', 'Demonstrações de exercícios', 'Animações e orientações passo a passo para cada exercício.'],
+      ['🍎', 'Nutrição inteligente', 'Refeições, calorias e macros ajustados às tuas preferências alimentares.'],
+      ['⌚', 'Apple Watch', 'Acompanha os treinos no pulso com frequência cardíaca, calorias e dados em tempo real.'],
+      ['📊', 'Análise de progresso', 'Gráficos para força, métricas corporais, consistência e rendimento.'],
+      ['❤️', 'Integração com HealthKit', 'Os teus dados de saúde e fitness ficam sincronizados entre iPhone e Apple Watch.'],
     ],
     footer: {
-      privacy: 'Politica de privacidade',
-      terms: 'Termos de utilizacao',
+      privacy: 'Política de privacidade',
+      terms: 'Termos de utilização',
       contact: 'Contacto',
       copyright: '© 2026 Fit3. Todos os direitos reservados.',
     },
@@ -814,7 +813,7 @@ export const locales = {
       benefitsSubtitle: '每一项功能都旨在减少你的试错成本，让训练更明确。',
       ctaTitle: '准备开始改变身材了吗？',
       ctaSubtitle:
-        '加入已经使用 Fit3 开启健身旅程的用户。立即免费下载，获得你的 AI 个性化计划。',
+        '告诉 Fit3 你的目标、经验和器械条件，获得个性化的训练与营养计划。免费下载。',
       ctaNote: '免费下载 • 无需信用卡',
     },
     features: [

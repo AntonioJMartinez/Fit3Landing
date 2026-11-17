@@ -16,7 +16,8 @@ No production identity is committed to the repository. Copy
 | --- | --- |
 | `FIT3_SITE_URL` | HTTPS production origin, without a path |
 | `FIT3_HIDE_LEGAL_LINKS` | Temporary `true`/`false` switch; when `true`, hides legal/support footer links while those real values are unavailable |
-| `FIT3_SUPPORT_EMAIL` | Public support email |
+| `FIT3_SUPPORT_EMAIL` | Public support email (optional when `FIT3_SUPPORT_URL` is set) |
+| `FIT3_SUPPORT_URL` | HTTPS support/FAQ page (optional when `FIT3_SUPPORT_EMAIL` is set) |
 | `FIT3_PRIVACY_URL` | HTTPS privacy-policy URL |
 | `FIT3_TERMS_URL` | HTTPS terms-of-use URL |
 | `FIT3_APP_STORE_ID` | Numeric Apple App Store ID |

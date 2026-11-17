@@ -64,7 +64,7 @@ for (const page of pages) {
 
   if (productionConfig.legal.linksEnabled) {
     configuredValues.push(
-      productionConfig.supportEmail,
+      productionConfig.supportUrl || productionConfig.supportEmail,
       productionConfig.legal.privacyUrl,
       productionConfig.legal.termsUrl
     );

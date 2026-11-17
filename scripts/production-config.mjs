@@ -5,10 +5,12 @@ const BASE_REQUIRED_ENVIRONMENT = [
 ];
 
 const LEGAL_ENVIRONMENT = [
-  'FIT3_SUPPORT_EMAIL',
   'FIT3_PRIVACY_URL',
   'FIT3_TERMS_URL',
 ];
+
+// Support contact: provide FIT3_SUPPORT_EMAIL, FIT3_SUPPORT_URL, or both.
+const SUPPORT_ENVIRONMENT = ['FIT3_SUPPORT_EMAIL', 'FIT3_SUPPORT_URL'];
 
 const RESERVED_HOSTNAMES = new Set([
   'example.com',
@@ -106,14 +108,21 @@ const requiredEnvironment = [
 const environment = readRequiredEnvironment(requiredEnvironment);
 
 if (hideLegalLinks) {
-  const providedLegalValues = LEGAL_ENVIRONMENT.filter((name) => process.env[name]?.trim());
+  const providedLegalValues = [...LEGAL_ENVIRONMENT, ...SUPPORT_ENVIRONMENT].filter((name) =>
+    process.env[name]?.trim()
+  );
 
   if (providedLegalValues.length > 0) {
     throw new Error(
-      'FIT3_HIDE_LEGAL_LINKS=true requires FIT3_SUPPORT_EMAIL, FIT3_PRIVACY_URL, and FIT3_TERMS_URL to be omitted. Set the flag to false and provide all three values before the final public release.'
+      'FIT3_HIDE_LEGAL_LINKS=true requires FIT3_SUPPORT_EMAIL, FIT3_SUPPORT_URL, FIT3_PRIVACY_URL, and FIT3_TERMS_URL to be omitted. Set the flag to false and provide the legal values before the final public release.'
     );
   }
+} else if (!SUPPORT_ENVIRONMENT.some((name) => process.env[name]?.trim())) {
+  throw new Error('Provide FIT3_SUPPORT_EMAIL or FIT3_SUPPORT_URL when legal links are enabled.');
 }
+
+const rawSupportEmail = process.env.FIT3_SUPPORT_EMAIL?.trim() ?? '';
+const rawSupportUrl = process.env.FIT3_SUPPORT_URL?.trim() ?? '';
 
 const siteUrl = parseProductionHttpsUrl('FIT3_SITE_URL', environment.FIT3_SITE_URL, {
   originOnly: true,
@@ -157,9 +166,12 @@ if (appArgument) {
 
 export const productionConfig = {
   siteUrl: siteUrl.origin,
-  supportEmail: hideLegalLinks
-    ? ''
-    : validateEmail('FIT3_SUPPORT_EMAIL', environment.FIT3_SUPPORT_EMAIL),
+  supportEmail:
+    hideLegalLinks || !rawSupportEmail ? '' : validateEmail('FIT3_SUPPORT_EMAIL', rawSupportEmail),
+  supportUrl:
+    hideLegalLinks || !rawSupportUrl
+      ? ''
+      : parseProductionHttpsUrl('FIT3_SUPPORT_URL', rawSupportUrl).toString(),
   legal: {
     linksEnabled: !hideLegalLinks,
     privacyUrl: hideLegalLinks
