@@ -38,10 +38,12 @@ export const siteConfig = {
   },
 };
 
+// Only figures verified in the app source (FitCoach/Utilities/exercises.json:
+// 1,500 ExerciseDB exercises, 372 of them bodyweight-only; 5 FitnessGoal cases).
 const sharedStats = [
-  { target: 1300, suffix: '+', label: { en: 'Exercises', es: 'Ejercicios', fr: 'Exercices', it: 'Esercizi', de: 'Übungen', pt: 'Exercícios', zh: '动作' } },
-  { target: 50, suffix: '+', label: { en: 'Workout Templates', es: 'Plantillas', fr: 'Programmes', it: 'Schede', de: 'Vorlagen', pt: 'Modelos', zh: '训练模板' } },
-  { target: 5, suffix: '', label: { en: 'Fitness Goals', es: 'Objetivos de fitness', fr: 'Objectifs fitness', it: 'Obiettivi fitness', de: 'Fitnessziele', pt: 'Objetivos de fitness', zh: '健身目标' } },
+  { value: 1500, suffix: '', label: { en: 'Exercises', es: 'Ejercicios', fr: 'Exercices', it: 'Esercizi', de: 'Übungen', pt: 'Exercícios', zh: '动作' } },
+  { value: 372, suffix: '', label: { en: 'No-equipment exercises', es: 'Ejercicios sin material', fr: 'Exercices sans matériel', it: 'Esercizi senza attrezzi', de: 'Übungen ohne Geräte', pt: 'Exercícios sem equipamento', zh: '无器械动作' } },
+  { value: 5, suffix: '', label: { en: 'Fitness goals', es: 'Objetivos de fitness', fr: 'Objectifs fitness', it: 'Obiettivi fitness', de: 'Fitnessziele', pt: 'Objetivos de fitness', zh: '健身目标' } },
 ];
 
 const sharedScreenshots = {
@@ -69,9 +71,11 @@ export const locales = {
       benefits: 'Benefits',
       download: 'Download Free',
       languageLabel: 'Language',
+      mainLabel: 'Main navigation',
+      menuLabel: 'Toggle menu',
     },
     hero: {
-      badge: 'Reach your goal in 3 months',
+      badge: 'For iPhone and Apple Watch',
       titleTop: 'AI Workout Planner',
       titleAccent: '& Meal Tracker',
       subtitle:
@@ -94,7 +98,7 @@ export const locales = {
       ctaTitle: 'Ready to Transform Your Body?',
       ctaSubtitle:
         "Tell Fit3 your goal, experience, and equipment, and get a personalized workout and nutrition plan. Free to download.",
-      ctaNote: 'Free to download • No credit card required',
+      ctaNote: 'Free download • Optional subscription',
     },
     features: [
       {
@@ -165,11 +169,15 @@ export const locales = {
       privacy: 'Privacy Policy',
       terms: 'Terms of Use',
       contact: 'Contact',
+      about: 'About Fit3',
+      calculator: 'Macro calculator',
+      guide: 'Home workout plan',
+      resourcesLabel: 'Resources',
       copyright: '© 2026 Fit3. All rights reserved.',
     },
     schema: {
       appCategory: 'HealthApplication',
-      operatingSystem: 'iOS, macOS, watchOS',
+      operatingSystem: 'iOS, watchOS',
     },
   },
   es: {
@@ -189,9 +197,11 @@ export const locales = {
       benefits: 'Ventajas',
       download: 'Descargar gratis',
       languageLabel: 'Idioma',
+      mainLabel: 'Navegación principal',
+      menuLabel: 'Abrir o cerrar el menú',
     },
     hero: {
-      badge: 'Alcanza tu objetivo en 3 meses',
+      badge: 'Para iPhone y Apple Watch',
       titleTop: 'Planifica entrenamientos',
       titleAccent: 'y controla tu nutrición',
       subtitle:
@@ -214,7 +224,7 @@ export const locales = {
       ctaTitle: '¿Listo para transformar tu cuerpo?',
       ctaSubtitle:
         'Cuéntale a Fit3 tu objetivo, tu experiencia y tu material, y recibe un plan de entrenamiento y nutrición personalizado. Descárgala gratis.',
-      ctaNote: 'Descarga gratis • Sin tarjeta de crédito',
+      ctaNote: 'Descarga gratis • Suscripción opcional',
     },
     features: [
       {
@@ -285,11 +295,15 @@ export const locales = {
       privacy: 'Política de privacidad',
       terms: 'Condiciones de uso',
       contact: 'Contacto',
+      about: 'Acerca de Fit3',
+      calculator: 'Calculadora de macros',
+      guide: 'Rutina en casa',
+      resourcesLabel: 'Recursos',
       copyright: '© 2026 Fit3. Todos los derechos reservados.',
     },
     schema: {
       appCategory: 'HealthApplication',
-      operatingSystem: 'iOS, macOS, watchOS',
+      operatingSystem: 'iOS, watchOS',
     },
   },
   fr: {
@@ -309,9 +323,11 @@ export const locales = {
       benefits: 'Avantages',
       download: 'Télécharger',
       languageLabel: 'Langue',
+      mainLabel: 'Navigation principale',
+      menuLabel: 'Ouvrir ou fermer le menu',
     },
     hero: {
-      badge: 'Atteignez votre objectif en 3 mois',
+      badge: 'Pour iPhone et Apple Watch',
       titleTop: 'Programme de sport',
       titleAccent: 'et suivi nutrition',
       subtitle:
@@ -334,7 +350,7 @@ export const locales = {
       ctaTitle: 'Prêt à transformer votre corps ?',
       ctaSubtitle:
         'Indiquez à Fit3 votre objectif, votre niveau et votre matériel, et recevez un programme d’entraînement et de nutrition personnalisé. Téléchargement gratuit.',
-      ctaNote: 'Téléchargement gratuit • Sans carte bancaire',
+      ctaNote: 'Téléchargement gratuit • Abonnement facultatif',
     },
     features: [
       {
@@ -405,11 +421,15 @@ export const locales = {
       privacy: 'Confidentialité',
       terms: 'Conditions d’utilisation',
       contact: 'Contact',
+      about: 'À propos de Fit3 (EN)',
+      calculator: 'Calculateur de macros (EN)',
+      guide: 'Entraînement à la maison (EN)',
+      resourcesLabel: 'Ressources',
       copyright: '© 2026 Fit3. Tous droits réservés.',
     },
     schema: {
       appCategory: 'HealthApplication',
-      operatingSystem: 'iOS, macOS, watchOS',
+      operatingSystem: 'iOS, watchOS',
     },
   },
   it: {
@@ -429,9 +449,11 @@ export const locales = {
       benefits: 'Vantaggi',
       download: 'Scarica gratis',
       languageLabel: 'Lingua',
+      mainLabel: 'Navigazione principale',
+      menuLabel: 'Apri o chiudi il menu',
     },
     hero: {
-      badge: 'Raggiungi il tuo obiettivo in 3 mesi',
+      badge: 'Per iPhone e Apple Watch',
       titleTop: 'Piano di allenamento',
       titleAccent: 'e nutrizione',
       subtitle:
@@ -454,7 +476,7 @@ export const locales = {
       ctaTitle: 'Pronto a trasformare il tuo corpo?',
       ctaSubtitle:
         'Indica a Fit3 obiettivo, esperienza e attrezzatura e ricevi un piano di allenamento e nutrizione personalizzato. Download gratuito.',
-      ctaNote: 'Download gratuito • Nessuna carta richiesta',
+      ctaNote: 'Download gratuito • Abbonamento facoltativo',
     },
     features: [
       {
@@ -525,11 +547,15 @@ export const locales = {
       privacy: 'Privacy',
       terms: 'Termini di utilizzo',
       contact: 'Contatti',
+      about: 'Informazioni su Fit3 (EN)',
+      calculator: 'Calcolatore di macro (EN)',
+      guide: 'Allenamento a casa (EN)',
+      resourcesLabel: 'Risorse',
       copyright: '© 2026 Fit3. Tutti i diritti riservati.',
     },
     schema: {
       appCategory: 'HealthApplication',
-      operatingSystem: 'iOS, macOS, watchOS',
+      operatingSystem: 'iOS, watchOS',
     },
   },
   de: {
@@ -549,9 +575,11 @@ export const locales = {
       benefits: 'Vorteile',
       download: 'Kostenlos laden',
       languageLabel: 'Sprache',
+      mainLabel: 'Hauptnavigation',
+      menuLabel: 'Menü öffnen oder schließen',
     },
     hero: {
-      badge: 'Erreiche dein Ziel in 3 Monaten',
+      badge: 'Für iPhone und Apple Watch',
       titleTop: 'KI-Trainingsplaner',
       titleAccent: '& Ernährungstracker',
       subtitle:
@@ -574,7 +602,7 @@ export const locales = {
       ctaTitle: 'Bereit, deinen Körper zu verändern?',
       ctaSubtitle:
         'Nenne Fit3 dein Ziel, dein Level und dein Equipment und erhalte einen personalisierten Trainings- und Ernährungsplan. Kostenlos herunterladen.',
-      ctaNote: 'Kostenloser Download • Keine Kreditkarte nötig',
+      ctaNote: 'Kostenloser Download • Optionales Abo',
     },
     features: [
       {
@@ -645,11 +673,15 @@ export const locales = {
       privacy: 'Datenschutz',
       terms: 'Nutzungsbedingungen',
       contact: 'Kontakt',
+      about: 'Über Fit3 (EN)',
+      calculator: 'Makro-Rechner (EN)',
+      guide: 'Training zu Hause (EN)',
+      resourcesLabel: 'Ressourcen',
       copyright: '© 2026 Fit3. Alle Rechte vorbehalten.',
     },
     schema: {
       appCategory: 'HealthApplication',
-      operatingSystem: 'iOS, macOS, watchOS',
+      operatingSystem: 'iOS, watchOS',
     },
   },
   pt: {
@@ -669,9 +701,11 @@ export const locales = {
       benefits: 'Vantagens',
       download: 'Descarregar grátis',
       languageLabel: 'Idioma',
+      mainLabel: 'Navegação principal',
+      menuLabel: 'Abrir ou fechar o menu',
     },
     hero: {
-      badge: 'Atinge o teu objetivo em 3 meses',
+      badge: 'Para iPhone e Apple Watch',
       titleTop: 'Plano de treino',
       titleAccent: 'e nutrição com IA',
       subtitle:
@@ -694,7 +728,7 @@ export const locales = {
       ctaTitle: 'Pronto para transformar o teu corpo?',
       ctaSubtitle:
         'Diz à Fit3 o teu objetivo, experiência e equipamento e recebe um plano de treino e nutrição personalizado. Descarrega grátis.',
-      ctaNote: 'Descarregamento gratuito • Sem cartão de crédito',
+      ctaNote: 'Descarregamento gratuito • Subscrição opcional',
     },
     features: [
       {
@@ -765,11 +799,15 @@ export const locales = {
       privacy: 'Política de privacidade',
       terms: 'Termos de utilização',
       contact: 'Contacto',
+      about: 'Sobre a Fit3 (EN)',
+      calculator: 'Calculadora de macros (EN)',
+      guide: 'Treino em casa (EN)',
+      resourcesLabel: 'Recursos',
       copyright: '© 2026 Fit3. Todos os direitos reservados.',
     },
     schema: {
       appCategory: 'HealthApplication',
-      operatingSystem: 'iOS, macOS, watchOS',
+      operatingSystem: 'iOS, watchOS',
     },
   },
   zh: {
@@ -789,9 +827,11 @@ export const locales = {
       benefits: '优势',
       download: '免费下载',
       languageLabel: '语言',
+      mainLabel: '主导航',
+      menuLabel: '打开或关闭菜单',
     },
     hero: {
-      badge: '3 个月内更接近目标',
+      badge: '适用于 iPhone 和 Apple Watch',
       titleTop: 'AI 健身计划',
       titleAccent: '与饮食追踪',
       subtitle:
@@ -814,7 +854,7 @@ export const locales = {
       ctaTitle: '准备开始改变身材了吗？',
       ctaSubtitle:
         '告诉 Fit3 你的目标、经验和器械条件，获得个性化的训练与营养计划。免费下载。',
-      ctaNote: '免费下载 • 无需信用卡',
+      ctaNote: '免费下载 • 可选订阅',
     },
     features: [
       {
@@ -885,11 +925,15 @@ export const locales = {
       privacy: '隐私政策',
       terms: '使用条款',
       contact: '联系我们',
+      about: '关于 Fit3（英文）',
+      calculator: '宏量营养素计算器（英文）',
+      guide: '居家训练计划（英文）',
+      resourcesLabel: '资源',
       copyright: '© 2026 Fit3. 保留所有权利。',
     },
     schema: {
       appCategory: 'HealthApplication',
-      operatingSystem: 'iOS, macOS, watchOS',
+      operatingSystem: 'iOS, watchOS',
     },
   },
 };
@@ -898,7 +942,7 @@ export const languageOrder = ['en', 'es', 'fr', 'it', 'de', 'pt', 'zh'];
 
 export function getStatsForLocale(localeCode) {
   return sharedStats.map((stat) => ({
-    target: stat.target,
+    value: stat.value,
     suffix: stat.suffix,
     label: stat.label[localeCode],
   }));

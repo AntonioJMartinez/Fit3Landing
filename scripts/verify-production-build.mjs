@@ -3,19 +3,12 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 import { productionConfig } from './production-config.mjs';
+import { contentPages, homePages, htmlEntries, htmlFileForPath } from './page-manifest.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const rootDir = path.resolve(__dirname, '..');
 const distDir = path.join(rootDir, 'dist');
-const pages = [
-  'index.html',
-  'es/index.html',
-  'fr/index.html',
-  'it/index.html',
-  'de/index.html',
-  'pt/index.html',
-  'zh/index.html',
-];
+const pages = htmlEntries;
 const googleSiteVerification = 'YYHqFWPJWAujEIqzM07zQ_gR9GMZgblZ2sVeVZkh5Nw';
 const issues = [];
 
@@ -47,6 +40,32 @@ for (const page of pages) {
     html.includes('href="#"')
   ) {
     issues.push(`${page}: contains a placeholder or inert link`);
+  }
+
+  // Claims that were removed because they could not be verified.
+  for (const banned of [/macOS/, /3 months|3 meses|3 mois|3 mesi|3 Monaten|3 个月/, /credit card|tarjeta de crédito|carte bancaire|Nessuna carta|Kreditkarte|cartão de crédito|信用卡/i, /Star Rating|Join thousands/i, /data-target=/]) {
+    if (banned.test(html)) {
+      issues.push(`${page}: contains removed or unverified claim ${banned}`);
+    }
+  }
+
+  if (!/<meta name="robots" content="index,follow/.test(html)) {
+    issues.push(`${page}: missing index,follow robots meta`);
+  }
+
+  const canonical = html.match(/<link rel="canonical" href="([^"]+)"/)?.[1] ?? '';
+  if (!canonical.startsWith(`${productionConfig.siteUrl}/`)) {
+    issues.push(`${page}: canonical ${canonical || '(missing)'} is not on the production origin`);
+  }
+
+  const orgIds = new Set(
+    [...html.matchAll(/"@type": "Organization",\s*"@id": "([^"]+)"/g)].map((match) => match[1])
+  );
+  if (orgIds.size !== 1 || !orgIds.has(`${productionConfig.siteUrl}/#organization`)) {
+    issues.push(`${page}: Organization must use the single @id ${productionConfig.siteUrl}/#organization`);
+  }
+  if (!html.includes(`"https://apps.apple.com/app/id${productionConfig.app.appStoreId}"`)) {
+    issues.push(`${page}: missing App Store sameAs`);
   }
 
   if (
@@ -120,10 +139,43 @@ for (const hreflang of ['en', 'es', 'fr', 'it', 'de', 'pt', 'zh', 'x-default']) 
   }
 }
 
+const sitemapEntries = [...sitemap.matchAll(/<url>([\s\S]*?)<\/url>/g)].map((match) => match[1]);
+const expectedLocs = [
+  ...Object.values(homePages).map((page) => page.path),
+  ...Object.values(contentPages).flatMap((pair) => [pair.en.path, pair.es.path]),
+].map((pathname) => `${productionConfig.siteUrl}${pathname}`);
+
+for (const loc of expectedLocs) {
+  const entry = sitemapEntries.find((block) => block.includes(`<loc>${loc}</loc>`));
+  if (!entry) {
+    issues.push(`sitemap.xml: missing ${loc}`);
+  } else if (!/<lastmod>\d{4}-\d{2}-\d{2}<\/lastmod>/.test(entry)) {
+    issues.push(`sitemap.xml: ${loc} has no lastmod`);
+  }
+}
+
+// Content pages must point at each other with hreflang and an English x-default.
+for (const pair of Object.values(contentPages)) {
+  for (const lang of ['en', 'es']) {
+    const file = path.join(distDir, htmlFileForPath(pair[lang].path));
+    if (!fs.existsSync(file)) continue;
+    const html = fs.readFileSync(file, 'utf8');
+    for (const [hreflang, target] of [['en', pair.en.path], ['es', pair.es.path], ['x-default', pair.en.path]]) {
+      if (!html.includes(`hreflang="${hreflang}" href="${productionConfig.siteUrl}${target}"`)) {
+        issues.push(`${pair[lang].path}: missing hreflang ${hreflang} -> ${target}`);
+      }
+    }
+  }
+}
+
+if (!fs.existsSync(path.join(distDir, 'llms.txt'))) {
+  issues.push('llms.txt: missing from dist');
+}
+
 if (issues.length > 0) {
   throw new Error(
     `Production artifact verification failed:\n${issues.map((issue) => `  - ${issue}`).join('\n')}`
   );
 }
 
-console.log(`Verified ${pages.length} localized pages and production metadata in dist/.`);
+console.log(`Verified ${pages.length} pages, sitemap lastmod/hreflang and production metadata in dist/.`);

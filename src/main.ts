@@ -43,7 +43,9 @@ function initLocalePreference(): void {
   document.querySelectorAll<HTMLSelectElement>('.language-select').forEach((select) => {
     select.addEventListener('change', () => {
       const targetPath = select.value;
-      const matchedLocale = Object.entries(LOCALE_PATHS).find(([, path]) => path === targetPath)?.[0];
+      const matchedLocale =
+        select.selectedOptions[0]?.dataset.locale ??
+        Object.entries(LOCALE_PATHS).find(([, path]) => path === targetPath)?.[0];
       const locale = normalizeLocale(matchedLocale);
 
       if (locale) {
@@ -100,51 +102,6 @@ function initRevealAnimations(): void {
 }
 
 // ============================================
-// Animated Counters
-// ============================================
-function initCounters(): void {
-  const counters = document.querySelectorAll<HTMLElement>('[data-target]');
-
-  const observer = new IntersectionObserver(
-    (entries) => {
-      entries.forEach((entry) => {
-        if (entry.isIntersecting) {
-          const el = entry.target as HTMLElement;
-          const target = parseInt(el.dataset.target || '0', 10);
-          animateCounter(el, target);
-          observer.unobserve(el);
-        }
-      });
-    },
-    { threshold: 0.5 }
-  );
-
-  counters.forEach((el) => observer.observe(el));
-}
-
-function animateCounter(el: HTMLElement, target: number): void {
-  const duration = 2000;
-  const startTime = performance.now();
-
-  function update(currentTime: number): void {
-    const elapsed = currentTime - startTime;
-    const progress = Math.min(elapsed / duration, 1);
-
-    // Ease out cubic
-    const eased = 1 - Math.pow(1 - progress, 3);
-    const current = Math.round(eased * target);
-
-    el.textContent = current.toString();
-
-    if (progress < 1) {
-      requestAnimationFrame(update);
-    }
-  }
-
-  requestAnimationFrame(update);
-}
-
-// ============================================
 // Navbar — Scroll Effect
 // ============================================
 function initNavbar(): void {
@@ -178,7 +135,8 @@ function initMobileMenu(): void {
 
   toggle.addEventListener('click', () => {
     toggle.classList.toggle('active');
-    menu.classList.toggle('open');
+    const open = menu.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', String(open));
   });
 
   // Close on link click
@@ -186,6 +144,7 @@ function initMobileMenu(): void {
     link.addEventListener('click', () => {
       toggle.classList.remove('active');
       menu.classList.remove('open');
+      toggle.setAttribute('aria-expanded', 'false');
     });
   });
 }
@@ -244,7 +203,6 @@ function initHeroParallax(): void {
 document.addEventListener('DOMContentLoaded', () => {
   initLocalePreference();
   initRevealAnimations();
-  initCounters();
   initNavbar();
   initMobileMenu();
   initSmoothScroll();

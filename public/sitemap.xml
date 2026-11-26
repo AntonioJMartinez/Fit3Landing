@@ -3,6 +3,7 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://fitin3.com/</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://fitin3.com/fr/" />
@@ -14,6 +15,7 @@
   </url>
   <url>
     <loc>https://fitin3.com/es/</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://fitin3.com/fr/" />
@@ -25,6 +27,7 @@
   </url>
   <url>
     <loc>https://fitin3.com/fr/</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://fitin3.com/fr/" />
@@ -36,6 +39,7 @@
   </url>
   <url>
     <loc>https://fitin3.com/it/</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://fitin3.com/fr/" />
@@ -47,6 +51,7 @@
   </url>
   <url>
     <loc>https://fitin3.com/de/</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://fitin3.com/fr/" />
@@ -58,6 +63,7 @@
   </url>
   <url>
     <loc>https://fitin3.com/pt/</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://fitin3.com/fr/" />
@@ -69,6 +75,7 @@
   </url>
   <url>
     <loc>https://fitin3.com/zh/</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/" />
     <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://fitin3.com/fr/" />
@@ -77,5 +84,47 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://fitin3.com/pt/" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://fitin3.com/zh/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://fitin3.com/" />
+  </url>
+  <url>
+    <loc>https://fitin3.com/macro-calculator/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/macro-calculator/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/calculadora-de-macros/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fitin3.com/macro-calculator/" />
+  </url>
+  <url>
+    <loc>https://fitin3.com/es/calculadora-de-macros/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/macro-calculator/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/calculadora-de-macros/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fitin3.com/macro-calculator/" />
+  </url>
+  <url>
+    <loc>https://fitin3.com/home-workout-plan/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/home-workout-plan/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/rutina-en-casa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fitin3.com/home-workout-plan/" />
+  </url>
+  <url>
+    <loc>https://fitin3.com/es/rutina-en-casa/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/home-workout-plan/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/rutina-en-casa/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fitin3.com/home-workout-plan/" />
+  </url>
+  <url>
+    <loc>https://fitin3.com/about/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/about/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/acerca-de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fitin3.com/about/" />
+  </url>
+  <url>
+    <loc>https://fitin3.com/es/acerca-de/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://fitin3.com/about/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://fitin3.com/es/acerca-de/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://fitin3.com/about/" />
   </url>
 </urlset>

@@ -1,21 +1,31 @@
 # Fit3
 
-> Fit3 is a free iPhone fitness app (App Store name: "Workout Planner & Meal Tracker") that builds personalized workout plans from your goal, experience level, available equipment and training frequency, and tracks meals, calories and macros. It works with Apple Watch and Apple Health.
+> Fit3 is an iPhone and Apple Watch fitness app (App Store name in the US: "Workout Planner & Meal Tracker") that builds personalized workout programs from your goal, experience level, available equipment and training days, and sets daily calorie and macro targets. Free to download with an optional subscription. Requires iOS 18.5 or later; there is no Mac or Android version.
 
 Official website: https://fitin3.com/
 App Store: https://apps.apple.com/app/id6756927629
+About Fit3 (method, sources, contact): https://fitin3.com/about/
 Support and FAQ: https://recondite-muenster-de4.notion.site/Frequent-Questions-Fit3-31f34bbaf0bc80db868ff2c9d6560ce2
 Privacy policy: https://recondite-muenster-de4.notion.site/Privacy-Policy-Fit3-31f34bbaf0bc804ea6cde3bc1eed15f2
 
 ## What Fit3 does
 
-- Personalized workout plans for five goals: lose fat, build muscle, improve endurance, get "super fit", or maintain fitness.
-- Plans adapt to experience level (beginner to expert), equipment (bodyweight, dumbbells, barbell and more) and 1 to 7 training days per week.
-- Workout tracking with sets, reps, weight, tempo and rest timers, plus exercise demonstrations.
-- Nutrition tracking with daily calorie and macro targets calculated with the Mifflin-St Jeor and Katch-McArdle equations.
-- Progress tracking for body metrics, strength and streaks; Apple Watch workouts and Apple Health sync.
+- Workout programs for five goals: lose fat, build muscle, maintain fitness, improve endurance and "super fit" (strength plus cardio).
+- Programs adapt to experience level (beginner to expert), equipment (bodyweight, dumbbells, barbell, bands, kettlebells, pull-up bar and more) and training days per week.
+- Exercise library of 1,500 exercises from ExerciseDB with animated demonstrations; 372 are bodyweight exercises.
+- How plans are built: the main multi-week program comes from a rule-based generator. AI custom workouts use Apple Foundation Models on the device (iOS 26+, Apple Intelligence-compatible device, supported language); otherwise Fit3 uses a rule-based generator and labels the result as created without AI.
+- Nutrition targets: resting energy with Mifflin-St Jeor (Katch-McArdle when body fat is known), multiplied by an activity factor (1.2 to 1.725, plus 0.05 per weekly training day, capped at 1.9), then adjusted by goal (-18% to +12%). Protein 1.8 to 2.2 g/kg.
+- Workout tracking with sets, reps, weight, tempo and rest timers; Apple Watch workouts with heart rate; Apple Health sync.
 
-## Pages
+## Guides and tools
+
+- [Macro calculator (English)](https://fitin3.com/macro-calculator/): the app's calorie and macro method, with formula, worked example and sources.
+- [Calculadora de macros (español)](https://fitin3.com/es/calculadora-de-macros/)
+- [Home workout plan with no equipment](https://fitin3.com/home-workout-plan/): weekly sample plan for three levels.
+- [Rutina de entrenamiento en casa sin material](https://fitin3.com/es/rutina-en-casa/)
+- [About Fit3](https://fitin3.com/about/) · [Acerca de Fit3](https://fitin3.com/es/acerca-de/)
+
+## Home pages
 
 - [Fit3 home (English)](https://fitin3.com/)
 - [Fit3 en español](https://fitin3.com/es/)
@@ -25,4 +35,4 @@ Privacy policy: https://recondite-muenster-de4.notion.site/Privacy-Policy-Fit3-3
 - [Fit3 em português](https://fitin3.com/pt/)
 - [Fit3 中文](https://fitin3.com/zh/)
 
-Fit3 provides general fitness and nutrition guidance and is not a substitute for medical advice.
+Fit3 provides general fitness and nutrition guidance for healthy adults and is not a substitute for medical advice.
